@@ -1,6 +1,6 @@
 {
   "xsappname": "MyHANAApp",
-"tenant-mode": "dedicated",
+  "tenant-mode": "dedicated",
   "scopes": [
     {
       "name": "$XSAPPNAME.Admin",
@@ -20,13 +20,12 @@
   ],
   "oauth2-configuration": {
     "credential-types": [
-        "binding-secret",
-        "x509"
+      "binding-secret",
+      "x509"
     ],
     "redirect-uris": [
-        "https://*.applicationstudio.cloud.sap/**",
-        "https://*.hana.ondemand.com/**"
+      "https://*.applicationstudio.cloud.sap/**",
+      "https://*.hana.ondemand.com/**"
     ]
+  }
 }
-}
-

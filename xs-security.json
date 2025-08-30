@@ -1,10 +1,11 @@
 {
   "xsappname": "MyHANAApp",
-  "tenant-mode": "dedicated",
+  "description": "MyHANAApp",
+  "tenant-mode": "shared",
   "scopes": [
     {
       "name": "$XSAPPNAME.Admin",
-      "description": "Admin"
+      "description": "MyHANAApp Admin"
     }
   ],
   "attributes": [],
